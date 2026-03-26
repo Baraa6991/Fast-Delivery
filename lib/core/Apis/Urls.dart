@@ -1,7 +1,7 @@
 // ignore_for_file: file_names
 
 class Urls {
-  static String ip = "192.168.1.3";
+  static String ip = "192.168.43.38";
   static String baseUrl = "http://$ip:8000/api";
   static String codecheck = '$baseUrl/users/emailVerify';
   static String register = '$baseUrl/users/register';
